@@ -1,16 +1,121 @@
 [
   {
     "id": 1,
-    "title": "Браслет и кольцо с розовыми камнями",
+    "title": "Набор: часы и 2 браслета (розовый)",
     "price": 0,
     "category": "set",
-    "image": "media/pink-set.jpg"
+    "image": "media/IMG_20261223_122712_929.jpg"
   },
   {
     "id": 2,
-    "title": "Тестовая карточка",
+    "title": "Подарочный набор: часы биколор и 2 браслета",
     "price": 0,
-    "category": "ring",
-    "image": ""
+    "category": "set",
+    "image": "media/IMG_20261223_122716_731.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Набор: часы и 2 браслета (белый перламутр)",
+    "price": 0,
+    "category": "set",
+    "image": "media/IMG_20261223_122718_855.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Набор: часы и 2 браслета (чёрный)",
+    "price": 0,
+    "category": "set",
+    "image": "media/IMG_20261223_122720_926.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Серьги «Клевер» (в ассортименте)",
+    "price": 0,
+    "category": "earrings",
+    "image": "media/IMG_20261223_122722_906.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Браслет на цепочке (тёмная вставка, серебро)",
+    "price": 0,
+    "category": "bracelet",
+    "image": "media/IMG_20261223_122724_954.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Браслет на цепочке «Клевер» (бирюзовый, серебро)",
+    "price": 0,
+    "category": "bracelet",
+    "image": "media/IMG_20261223_122726_043.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Часы с зелёным циферблатом (золото)",
+    "price": 0,
+    "category": "watch",
+    "image": "media/IMG_20261223_125826_835.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Часы биколор с белым циферблатом",
+    "price": 0,
+    "category": "watch",
+    "image": "media/IMG_20261223_125829_708.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Часы с белым перламутровым циферблатом (серебро)",
+    "price": 0,
+    "category": "watch",
+    "image": "media/IMG_20261223_125831_820.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Браслет «Клевер» 5 мотивов (бордовый, серебро)",
+    "price": 0,
+    "category": "bracelet",
+    "image": "media/IMG_20261223_125833_102.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Браслет «Клевер» 5 мотивов (бордовый, золото)",
+    "price": 0,
+    "category": "bracelet",
+    "image": "media/IMG_20261223_125835_163.jpg"
+  },
+  {
+    "id": 13,
+    "title": "Браслет «Клевер» 5 мотивов (бирюзовый, серебро)",
+    "price": 0,
+    "category": "bracelet",
+    "image": "media/IMG_20261223_125837_476.jpg"
+  },
+  {
+    "id": 14,
+    "title": "Браслет «Клевер» 5 мотивов (бирюзовый, золото)",
+    "price": 0,
+    "category": "bracelet",
+    "image": "media/IMG_20261223_125839_074.jpg"
+  },
+  {
+    "id": 15,
+    "title": "Браслет «Клевер» 5 мотивов (розовый, серебро)",
+    "price": 0,
+    "category": "bracelet",
+    "image": "media/IMG_20261223_125840_826.jpg"
+  },
+  {
+    "id": 16,
+    "title": "Браслет «Клевер» 5 мотивов (розовый, золото)",
+    "price": 0,
+    "category": "bracelet",
+    "image": "media/IMG_20261223_125842_368.jpg"
+  },
+  {
+    "id": 17,
+    "title": "Набор: теннисный браслет и кольцо (розовые камни)",
+    "price": 0,
+    "category": "set",
+    "image": "media/IMG_20261223_130019_655.jpg"
   }
 ]
