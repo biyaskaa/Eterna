@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Браслет и кольцо с розовыми камнями",
+    "price": 0,
+    "category": "set",
+    "image": "media/pink-set.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Тестовая карточка",
+    "price": 0,
+    "category": "ring",
+    "image": ""
+  }
+]
